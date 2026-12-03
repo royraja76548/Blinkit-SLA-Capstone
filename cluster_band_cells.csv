@@ -1,0 +1,25 @@
+city,cluster,band,total_delivered,on_time_orders,compliance_pct,cell_label
+Bengaluru,Indiranagar,Afternoon,192,169,88.02,Indiranagar - Afternoon
+Bengaluru,Indiranagar,Evening,313,245,78.27,Indiranagar - Evening
+Bengaluru,Indiranagar,Lunch,242,199,82.23,Indiranagar - Lunch
+Bengaluru,Indiranagar,Morning,192,171,89.06,Indiranagar - Morning
+Bengaluru,Koramangala,Afternoon,194,181,93.3,Koramangala - Afternoon
+Bengaluru,Koramangala,Evening,304,181,59.54,Koramangala - Evening
+Bengaluru,Koramangala,Lunch,236,194,82.2,Koramangala - Lunch
+Bengaluru,Koramangala,Morning,204,179,87.75,Koramangala - Morning
+Bengaluru,Whitefield,Afternoon,180,153,85.0,Whitefield - Afternoon
+Bengaluru,Whitefield,Evening,314,245,78.03,Whitefield - Evening
+Bengaluru,Whitefield,Lunch,251,107,42.63,Whitefield - Lunch
+Bengaluru,Whitefield,Morning,205,185,90.24,Whitefield - Morning
+Mumbai,Andheri,Afternoon,188,172,91.49,Andheri - Afternoon
+Mumbai,Andheri,Evening,332,161,48.49,Andheri - Evening
+Mumbai,Andheri,Lunch,269,220,81.78,Andheri - Lunch
+Mumbai,Andheri,Morning,193,173,89.64,Andheri - Morning
+Mumbai,Powai,Afternoon,187,165,88.24,Powai - Afternoon
+Mumbai,Powai,Evening,303,225,74.26,Powai - Evening
+Mumbai,Powai,Lunch,235,183,77.87,Powai - Lunch
+Mumbai,Powai,Morning,200,179,89.5,Powai - Morning
+Mumbai,Thane,Afternoon,178,153,85.96,Thane - Afternoon
+Mumbai,Thane,Evening,283,222,78.45,Thane - Evening
+Mumbai,Thane,Lunch,224,191,85.27,Thane - Lunch
+Mumbai,Thane,Morning,197,184,93.4,Thane - Morning

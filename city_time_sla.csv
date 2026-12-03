@@ -1,0 +1,9 @@
+city,band,total_delivered,on_time_orders,compliance_percentage
+Bengaluru,Afternoon,566,503,88.87
+Bengaluru,Evening,931,671,72.07
+Bengaluru,Lunch,729,500,68.59
+Bengaluru,Morning,601,535,89.02
+Mumbai,Afternoon,553,490,88.61
+Mumbai,Evening,918,608,66.23
+Mumbai,Lunch,728,594,81.59
+Mumbai,Morning,590,536,90.85
